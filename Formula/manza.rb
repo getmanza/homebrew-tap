@@ -4,28 +4,28 @@
 class Manza < Formula
   desc "Command-line interface for the Manza API"
   homepage "https://github.com/getmanza/cli"
-  version "2.0.0"
+  version "2.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/getmanza/cli/releases/download/v#{version}/manza-darwin-arm64"
-      sha256 "45cd02c4d3ea0663cc486092f7a54f6f2661f2e5b34090e88a2ca1b628b54b74"
+      sha256 "d2947483b672b27348af362e4207e054c448589c111dfd0ef6f24aa5eb914de4"
     end
     on_intel do
       url "https://github.com/getmanza/cli/releases/download/v#{version}/manza-darwin-x64"
-      sha256 "2463cd760bb78985d5843c31afbd3aeb09f806647bcef630c09f4e39a47116f7"
+      sha256 "2c79b5ac29328a885f6b6c47845b3490277dbf1db7634d04da4816103c6be93e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/getmanza/cli/releases/download/v#{version}/manza-linux-arm64"
-      sha256 "d6b7d5a6de45ee2fcdbe739361bf6c7a19119097417695cf87b14c6ebd1c2e21"
+      sha256 "dffec73c5f68605d767fc8e477c91a46c5894d24c3191cdded542f5ceee4f7a3"
     end
     on_intel do
       url "https://github.com/getmanza/cli/releases/download/v#{version}/manza-linux-x64"
-      sha256 "07774917dcdf303f41b78b028dd8b16ee18bc208bfb5223541b8bc3ece34a0a1"
+      sha256 "33a68deea5b9e4395d23811e6530d116d0014de1d538e6dfeee4d4d9c3401b09"
     end
   end
 
